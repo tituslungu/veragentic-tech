@@ -7,7 +7,7 @@
   root.classList.add('js');
 
   var CFG = window.VERAGENTIC || {};
-  var EMAIL = 'hello@veragentic.ai';
+  var EMAIL = 'hello@veragentic.tech';
   var SUBJECT = 'Inquiry from veragentic.ai';
 
   /* ---- GA4: loads only when a valid measurement ID is set in config.js ---- */

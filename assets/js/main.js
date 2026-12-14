@@ -8,7 +8,7 @@
 
   var CFG = window.VERAGENTIC || {};
   var EMAIL = 'hello@veragentic.tech';
-  var SUBJECT = 'Inquiry from veragentic.ai';
+  var SUBJECT = 'Inquiry from veragentic.tech';
 
   /* ---- GA4: loads only when a valid measurement ID is set in config.js ---- */
   var gaId = String(CFG.MEASUREMENT_ID || '').trim();
@@ -210,7 +210,7 @@
     var fd = new FormData(form);
     fd.append('access_key', accessKey);
     fd.append('subject', SUBJECT);
-    fd.append('from_name', 'veragentic.ai');
+    fd.append('from_name', 'veragentic.tech');
     fd.append('replyto', email);
 
     fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
